@@ -1,0 +1,47 @@
+site_name: Tanay Rastogi
+site_url: https://mydomain.org/tanayrastogi
+site_description: "Personal Website of Tanay Rastogi."
+copyright: "&copy; 2025, Tanay Rastogi"
+
+theme:
+  name: material
+
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    
+  language: en
+
+  font:
+    text: Inter
+    code: Noto Sans Mono
+
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - toc.follow
+    - navigation.top
+
+
+
+nav:
+  - Home: index.md
+  - Publications: publications.md
+  - Projects:
+    - projects/Midnattsloppet.md
+    - projects/Name-Mathcing.md
